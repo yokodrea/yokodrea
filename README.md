@@ -1,6 +1,6 @@
 
 
-![snake gif](https://github.com/yokodrea/yokodrea/blob/output/github-snake-dark.svg)
+
 
 <!--
 **yokodrea/yokodrea** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -24,15 +24,10 @@ Here are some ideas to get you started:
 ✉️  You can shoot me an email  I'll try to respond as soon as I can.
 📄  Please have a look at my Résumé for more details about me. I'm open to feedback and suggestions!
 
-🪄Heyy Guys!, I’m Sabarish — but in the developer realm, I go by **Yoko** ✨
-
--->
+![snake gif](https://github.com/yokodrea/yokodrea/blob/output/github-snake-dark.svg) (it's not working need to do something and it should be above)
+Old summary 
 
 # 💫 About Me:
-
- 
-
-
 
 🎯 **Vision**: *To simplify lives by building meaningful tools that leverage technology to solve real-world problems.*<br>
 
@@ -45,14 +40,22 @@ Here are some ideas to get you started:
 💬 Open for meaningful collabs, pro bono work, or just a good convo related to anything feel free to reach out.<br>
 
 ✨ Who are your friends?  <br>
-
- *Just some fellow travelers on this journey we call life.*  <br>
+    *Just some fellow travelers on this journey we call life.* <br>
  
 🤝 I’m looking for fellow travelers on this journey we call life<br>
 
 🛠️Let’s build something meaningful together.
 
 
+[![](https://visitcount.itsvg.in/api?id=yokodrea&icon=0&color=11)](https://visitcount.itsvg.in)
+
+-->
+
+
+
+
+
+<!--
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sabarishr325@gmail.com) 
 
@@ -70,13 +73,16 @@ Here are some ideas to get you started:
 
 
 
+-->
+
+
+O~O
+
+Loading `...`
 
 
 
----
-[![](https://visitcount.itsvg.in/api?id=yokodrea&icon=0&color=11)](https://visitcount.itsvg.in)
 
 
 
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
